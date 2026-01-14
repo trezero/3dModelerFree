@@ -1,0 +1,5 @@
+{
+  "name": "Precision 3D Resizer",
+  "description": "A high-fidelity tool for inspecting, measuring, and resizing STL and 3MF models before 3D printing. Includes interactive 3D viewing, bounding box measurements, and uniform scaling.",
+  "requestFramePermissions": []
+}
